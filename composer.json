@@ -17,11 +17,11 @@
         }
     ],
     "require": {
-        "moox/core": "5.3.1",
+        "moox/core": "5.3.2",
         "web-auth/webauthn-lib": "^5.0"
     },
     "require-dev": {
-        "moox/devtools": "5.3.1"
+        "moox/devtools": "5.3.2"
     },
     "autoload": {
         "psr-4": {
